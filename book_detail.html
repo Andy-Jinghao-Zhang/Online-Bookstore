@@ -140,8 +140,9 @@
                     ${{ book.price }}
                 </p>
 
-                <p>Ordering will be available soon.</p>
-
+                <a class="back-link" href="{% url 'place_order' book.id %}">
+                    Place Order
+                </a>
             </div>
 
         </div>
